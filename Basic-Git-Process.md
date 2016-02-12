@@ -18,3 +18,10 @@
 * Merge developer branch into the beta branch for integration testing
 * Once all developer branches are merged into the beta branch, tag the commit as "Beta_Release_version"
 * Once integration/beta testing is complete, merge the beta branch into master. Tag the commit as "Release_version"
+
+## Commit Message Style
+
+* Let's try to follow the guide described on this page: http://chris.beams.io/posts/git-commit/
+* **_BRIEFLY_** summarize the commit in a subject line in 50 characters or less
+* The body of the message should contain a more detailed explanation of _what_ and _how_
+* The body should be separated from the subject line by a blank space. Keep each line in the body to 72 characters.
